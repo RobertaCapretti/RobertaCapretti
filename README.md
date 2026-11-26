@@ -1,11 +1,11 @@
 <h1 align="center">Hola 👋, soy Roberta Capretti</h1>
-<h3 align="center">Project Manager | Data & BI Delivery | Strategic Leadership</h3>
+<h3 align="center">Technical Project Manager & Delivery Lead | Data, Analytics & AI</h3>
 
 💡 Combino visión estratégica y profundidad técnica para liderar equipos que entregan resultados.
 
-Project Manager con más de 6 años de experiencia liderando proyectos, equipos interdisciplinarios y stakeholders en organizaciones sociales y tecnológicas.
+Project Manager con más de 7 años de experiencia liderando proyectos, equipos interdisciplinarios y stakeholders en organizaciones sociales y tecnológicas.
 
-Actualmente lidero la entrega de soluciones de Data & BI para una multinacional automotriz, coordinando un equipo remoto y priorizando iniciativas en entornos ágiles.
+Actualmente lidero la entrega de soluciones de Data, BI & Ingeniería de Datos para una multinacional automotriz, coordinando un equipo remoto y priorizando iniciativas en entornos ágiles.
 
 Mi diferencial es combinar gestión de proyectos con criterio técnico: entiendo lo que el equipo construye porque también participé del desarrollo de soluciones de BI, automatización e IA aplicada.
 
@@ -39,11 +39,6 @@ Claude • LangGraph • MCP
 
 <h3 align="left">🚀 Proyectos destacados</h3>
 
-### 🤖 Mountain Risk Assessment Agent
-Agente de IA desarrollado con LangChain y Llama 3.3 70B (GroqCloud) para evaluar riesgo en excursiones de montaña mediante lenguaje natural.  
-El agente decide autónomamente qué tools invocar, combina un motor de scoring determinístico con razonamiento agéntico y genera  recomendaciones contextualizadas como guía de montaña.  
-Diseñado en el marco del programa interno de IA Generativa de Taligent — **reconocido como proyecto destacado**.
-
 
 ### 🤖 AI Project Reporting Agent
 Agente de IA que automatiza la generación de reportes ejecutivos de proyecto adaptados a cada stakeholder.  
@@ -51,8 +46,15 @@ Convierte un único estado del proyecto en comunicaciones diferenciadas según e
 Este proyecto representa el primer componente de una futura suite de agentes de IA orientada a automatizar procesos de Project Management.  
 
 
+### 🤖 Mountain Risk Assessment Agent
+Agente de IA desarrollado con LangChain y Llama 3.3 70B (GroqCloud) para evaluar riesgo en excursiones de montaña mediante lenguaje natural.  
+El agente decide autónomamente qué tools invocar, combina un motor de scoring determinístico con razonamiento agéntico y genera  recomendaciones contextualizadas como guía de montaña.  
+Diseñado en el marco del programa interno de IA Generativa de Taligent — **reconocido como proyecto destacado**.
+
+
 ### 📈 BI & Analytics
 Casos de BI, análisis funcional y automatización desarrollados en Power BI y Qlik Sense, que reflejan la base técnica sobre la que hoy lidero equipos y proyectos de datos.
+
 
 📁 [Ver portfolio completo](https://github.com/RobertaCapretti/portfolio)
 
@@ -60,7 +62,7 @@ Casos de BI, análisis funcional y automatización desarrollados en Power BI y Q
 
 ### 🌍 Summary 
 
-Project Manager with a strong background in Data & BI Delivery, combining project management, stakeholder coordination and technical expertise in analytics. 
+Technical Project Manager with a strong background in Data, Analytics & AI Delivery, combining project management, stakeholder coordination and technical expertise in analytics. 
 My experience spans corporate and social sectors, leading cross-functional teams, managing budgets and delivering data-driven solutions. 
 I believe the best technical leaders understand both business priorities and the technology behind them.
 
